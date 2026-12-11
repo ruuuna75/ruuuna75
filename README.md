@@ -2,7 +2,7 @@
 
 I'm an Information Engineering student at the Technical University of Munich (TUM) and a Software Engineering Intern based in Germany.
 
-I'm interested in frontend engineering, developer experience (DX), and human-computer interaction (HCI), particularly in making software and technical information easier to understand and use.
+I'm interested in frontend engineering, developer experience, and human-computer interaction, particularly in making software and technical information easier to understand and use.
 
 ## What I do
 
@@ -20,8 +20,3 @@ Before studying engineering, I spent four years working in educational content e
 - **Frontend:** TypeScript, JavaScript, Svelte, HTML
 - **Other languages:** Java, SQL
 - **Tools:** Git, GitHub
-
-## Selected projects
-
-- **[CoolHeilbronn](https://github.com/ruuuna75/CoolHeilbronn)** — A hackathon team project visualizing urban heat data in Heilbronn. I contributed to web development using Python, Flask, HTML, and CSS.
-- **[Maze Runner](https://github.com/ruuuna75/java-game-project-mazerunner)** — A Java game developed as part of a university team project.
