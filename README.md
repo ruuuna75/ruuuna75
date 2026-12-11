@@ -1,4 +1,4 @@
-# Hi, I'm Runa 👋
+# Hi, I'm Runa
 
 I'm an Information Engineering student at the Technical University of Munich (TUM) and a Software Engineering Intern based in Germany.
 
