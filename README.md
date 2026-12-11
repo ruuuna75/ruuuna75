@@ -19,15 +19,9 @@ Before studying engineering, I spent four years working in educational content e
 
 - **Frontend:** TypeScript, JavaScript, Svelte, HTML
 - **Other languages:** Java, SQL
-- **Tools:** Git, GitHub, Node.js
+- **Tools:** Git, GitHub
 
 ## Selected projects
 
 - **[CoolHeilbronn](https://github.com/ruuuna75/CoolHeilbronn)** — A hackathon team project visualizing urban heat data in Heilbronn. I contributed to web development using Python, Flask, HTML, and CSS.
 - **[Maze Runner](https://github.com/ruuuna75/java-game-project-mazerunner)** — A Java game developed as part of a university team project.
-
-## What I care about
-
-I believe good software should make the next step clear, even when something goes wrong. I'm particularly interested in intuitive interfaces, actionable error messages, and documentation that helps people solve problems independently.
-
-I'm currently exploring how these principles apply to developer tools and APIs.
