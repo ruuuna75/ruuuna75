@@ -17,8 +17,8 @@ Before studying engineering, I spent four years working in educational content e
 
 ## Tech stack
 
-- **Frontend:** TypeScript, JavaScript, Svelte, HTML, CSS, Tailwind CSS
-- **Other languages:** Python, Java, SQL, R
+- **Frontend:** TypeScript, JavaScript, Svelte, HTML
+- **Other languages:** Java, SQL
 - **Tools:** Git, GitHub, Node.js
 
 ## Selected projects
