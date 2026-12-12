@@ -19,4 +19,3 @@ Before studying engineering, I spent four years working in educational content e
 
 - **Frontend:** TypeScript, JavaScript, Svelte, HTML
 - **Other languages:** Java, SQL
-- **Tools:** Git, GitHub
